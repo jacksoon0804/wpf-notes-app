@@ -3,4 +3,4 @@
 ## 2017
 
 - Project started by jacksoon0804
-- 2019-11-27: Add webhook integration
+- 2020-01-02: Release v1.2.0
